@@ -61,7 +61,7 @@ export const navbarItems: NavItem[] = [
   },
   {
     label: "Testimonials",
-    href: "/#testimonials",
+    href: "/testimonials",
     hasChild: false,
   },
   {
